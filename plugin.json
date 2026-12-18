@@ -1,0 +1,17 @@
+{
+  "name": "pro-difficult-conversation-script",
+  "displayName": "Preparing Calm, Constructive Scripts for Difficult Conversations (Chuẩn bị kịch bản điềm tĩnh, mang tính xây dựng cho cuộc trò chuyện khó)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-difficult-conversation-script",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Preparing Calm, Constructive Scripts for Difficult Conversations | Chuẩn bị kịch bản điềm tĩnh, mang tính xây dựng cho cuộc trò chuyện khó - Trang bị khung chuẩn bị có cấu trúc",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-difficult-conversation-script (Chuẩn bị kịch bản điềm tĩnh, mang tính xây dựng cho cuộc trò chuyện khó) to my current task",
+    "Validate inputs and checklist for pro-difficult-conversation-script"
+  ]
+}
